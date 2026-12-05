@@ -1,0 +1,3 @@
+Total feedbacks: 43
+Count of positive feedbacks: 21
+Count of negative feedbacks: 22
